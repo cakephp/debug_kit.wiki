@@ -1,16 +1,10 @@
 A general roadmap for future releases
 
-### 2.2.1
+### 2.2.x
 
 * Bugfixes for the 2.2.x release
 
-### 2.3
-
-* Update look and feel. Something similar to https://github.com/cakephp/debug_kit/pull/57
-* Possibly move toolbar history into a SQLite database instead of Cache based.
-* Bugfixes
-
-### 3.0
+### 3.0 *mostly complete*
 
 * Update to CakePHP 3.0
 * Re-architect toolbar to use a dispatcher filter.
