@@ -1,3 +1,12 @@
+## Version map
+
+| DebugKit plugin | branch | CakePHP core | PHP min |
+| --- | --- | --- | --- |
+| 2.x (EOL) | 2.2 | 3.x | PHP 5.3 |
+| 3.x | cake3 | 3.x | PHP 5.6 |
+| 4.x | master | 4.x | PHP 7.2 |
+
+
 ## Roadmap
 
 See the [[roadmap]] for more information on what is being planned for future releases.
