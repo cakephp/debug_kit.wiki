@@ -6,6 +6,14 @@
 | 3.x | 3.x | 3.x | PHP 5.6 |
 | 4.x | master | 4.x | PHP 7.2 |
 
+Older versions:
+
+* `1.0, 1.1, 1.2` are compatible with CakePHP 1.2.x. These releases of DebugKit	
+  will not work with CakePHP 1.3. You can also use the `1.2-branch` for the mos	
+  recent updates and bugfixes.	
+* `1.3.0` is compatible with CakePHP 1.3.x only. It will not work with CakePHP	
+  1.2. You can also use the `1.3` branch to get the most recent updates and	
+  bugfixes.
 
 ## Roadmap
 
